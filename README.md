@@ -1,4 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Ajay Pratap
+
+I am a **Computer Science Engineering student** at VIT Bhopal University, specializing in **AI & ML**.
+
+### 🛠 Tech Stack
+* **Languages:** C++, Python, Java
+* **Web:** HTML, CSS, JavaScript
+* **Focus:** Data Structures & Algorithms (DSA), Artificial Intelligence
+
+### 🚀 Projects
+* Developing a Siri-like Android application.
+
+### 📫 Contact
+* ajaypratapsingh7600@gmail.com
+* ajay.24bai10760@vitbhopal.ac.in
 
 <!--
 **ajay-pratap-ai/ajay-pratap-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
