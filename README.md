@@ -9,6 +9,7 @@ I am a **Computer Science Engineering student** at VIT Bhopal University, specia
 
 ### 🚀 Projects
 * Developing a Siri-like Android application.
+* Stock portfolio risk dashboard
 
 ### 📫 Contact
 * ajaypratapsingh7600@gmail.com
